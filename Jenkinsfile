@@ -25,6 +25,7 @@ pipeline {
 
         stage('Run Docker Container') {
             steps {
+                bat 'docker images'
                 bat 'docker stop springboot-demo  exit 0'
                 bat 'docker rm springboot-demo  exit 0'
                 bat 'docker run -d --name springboot-demo -p 9090:8080 springboot-demo'
