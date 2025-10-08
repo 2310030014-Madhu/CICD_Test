@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Clone Repo') {
             steps {
-                git branch: 'main', url: 'https://github.com/maver1cks-86/demo-project.git'
+                git branch: 'main', url: 'https://github.com/2310030014-Madhu/CICD_Test.git'
             }
         }
 
