@@ -11,6 +11,10 @@ import java.util.List;
 public class EmployeeController {
 
     private final EmployeeRepository repository;
+     @PostMapping("/sum")
+    public String sum(@RequestParam int a,@RequestParam int b){
+        return "hello world"+" "+(a+b);
+    }
 
     public EmployeeController(EmployeeRepository repository) {
         this.repository = repository;
